@@ -2,6 +2,8 @@
 
 [← 上一頁](intro.md) · [本章導覽](intro.md) · [總目錄](../../README.md#課程地圖) · [下一頁 →](02-speech.md)
 
+延伸教學：[從 PPTX 萃取可追溯的知識](pptx-knowledge.md)
+
 ## 學習目標
 
 完成本節後，你應能：

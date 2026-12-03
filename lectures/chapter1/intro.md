@@ -4,6 +4,8 @@
 
 [本章 Lab](../../labs/01/README.md)
 
+延伸教學：[從 PPTX 萃取可追溯的知識](pptx-knowledge.md)
+
 ## 本章小節
 
 - [1.1 文件解析的每一層](01-documents.md)
